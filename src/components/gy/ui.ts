@@ -1,0 +1,9 @@
+export const btn = "inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-6 text-sm font-semibold transition-all duration-200 focus-visible:outline-2 focus-visible:outline-ring";
+export const btnPrimary = `${btn} bg-primary text-primary-foreground hover:brightness-110 hover:-translate-y-0.5`;
+export const btnGhost = `${btn} border border-border text-foreground hover:bg-muted`;
+export const btnWa = `${btn} bg-whatsapp text-whatsapp-foreground hover:brightness-110`;
+export const wrap = "mx-auto w-full max-w-7xl px-5 sm:px-8";
+export const eyebrow = "text-sm font-semibold text-primary";
+export const glass = "glass rounded-2xl";
+export const glassStrong = "glass-strong rounded-2xl";
+export const field = "w-full rounded-xl border border-glass-border bg-glass px-4 text-base outline-none backdrop-blur-md focus:border-primary";

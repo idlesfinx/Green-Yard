@@ -1,0 +1,3 @@
+- [x] Apply the dark leafy reference theme across Green Yard.
+- [x] Remove photo attachments and related prompts from space help.
+- [x] Check phone and desktop pages, space help, and cart ordering.
