@@ -121,7 +121,7 @@ export function Footer() {
         <div>
           <p className="font-display text-2xl font-semibold">Green Yard</p>
           <p className="mt-2 text-sm opacity-75">Indoor & Outdoor Plants Made Easy</p>
-          <a href={waLink("Hi Green Yard! 🌿 I have a question.")} target="_blank" rel="noreferrer" className={`${btnWa} mt-6`}><MessageCircle size={18} />+94 71 085 0662</a>
+          <a href={waLink("Hi Green Yard! 🌿 I have a question.")} target="_blank" rel="noreferrer" className={`${btnWa} mt-6`}><MessageCircle size={18} />+94 72 778 8828</a>
         </div>
         <div className="space-y-1 text-sm"><p className="font-semibold">Hours</p><p className="opacity-75">Every day, 8 am – 7 pm</p>
           <p className="pt-4 font-semibold">We serve</p><p className="opacity-75">Colombo & nearby towns</p></div>

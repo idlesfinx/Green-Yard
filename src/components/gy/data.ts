@@ -13,7 +13,7 @@ import fern from "@/assets/fern.webp";
 const img = { snake, pothos, areca, calathea, spider, zz, bougainvillea, hibiscus, croton, bamboo, jasmine, fern };
 
 // Swap WHATSAPP_NUMBER for the real hotline (country code, digits only).
-export const WHATSAPP_NUMBER = "94710850662";
+export const WHATSAPP_NUMBER = "94727788828";
 export const waLink = (text?: string) =>
   `https://wa.me/${WHATSAPP_NUMBER}${text ? `?text=${encodeURIComponent(text)}` : ""}`;
 
