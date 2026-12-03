@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { ogImageMeta } from "@/components/gy/seo";
 import calathea from "@/assets/calathea.webp";
 import { DecorateForm } from "@/components/gy/DecorateForm";
 import { eyebrow, wrap } from "@/components/gy/ui";
@@ -12,6 +13,7 @@ export const Route = createFileRoute("/decorate")({
       { property: "og:description", content: "Free plant help for your space, on WhatsApp." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      ...ogImageMeta,
     ],
   }),
   component: Decorate,

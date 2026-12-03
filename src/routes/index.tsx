@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { ogImageMeta } from "@/components/gy/seo";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import pothos from "@/assets/pothos.webp";
@@ -14,6 +15,7 @@ export const Route = createFileRoute("/")({
       { property: "og:description", content: "Pick plants and order on WhatsApp in seconds." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      ...ogImageMeta,
     ],
   }),
   component: Index,

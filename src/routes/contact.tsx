@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { ogImageMeta } from "@/components/gy/seo";
 import { Clock, MapPin, MessageCircle } from "lucide-react";
 import pothos from "@/assets/pothos.webp";
 import { TOWNS, waLink } from "@/components/gy/data";
@@ -13,6 +14,7 @@ export const Route = createFileRoute("/contact")({
       { property: "og:description", content: "Chat with us on WhatsApp for orders and plant advice." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      ...ogImageMeta,
     ],
   }),
   component: Contact,

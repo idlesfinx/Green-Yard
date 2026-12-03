@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { ogImageMeta } from "@/components/gy/seo";
 import { HeartHandshake, MessageCircle, ShieldCheck, ShoppingBag, Sun } from "lucide-react";
 import hero from "@/assets/hero-leaves.webp";
 import fern from "@/assets/fern.webp";
@@ -13,6 +14,7 @@ export const Route = createFileRoute("/about")({
       { property: "og:description", content: "Who we are, how it works and why people choose Green Yard." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      ...ogImageMeta,
     ],
   }),
   component: About,
