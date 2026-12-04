@@ -43,7 +43,7 @@ function About() {
           <h1 className="mt-3 font-display text-4xl font-light leading-tight sm:text-5xl">No more <b className="font-semibold">guessing</b> which plant will live.</h1>
           <p className="mt-5 max-w-md text-muted-foreground">Most plants die because they're in the wrong spot. We help you pick the right ones for your home and routine.</p>
         </div>
-        <img src={fern} alt="Boston fern in a pot" className="aspect-[4/3] w-full rounded-3xl bg-card object-cover" />
+        <img src={fern} alt="Boston fern in a pot" className="aspect-[4/3] w-full rounded-3xl glass-photo plant-cutout border border-glass-border object-contain p-6" />
       </section>
       <section className={`${wrap} grid gap-4 pb-16 sm:grid-cols-2 lg:grid-cols-4`}>
         {FACTS.map(([t, d]) => <div key={t} className="rounded-3xl bg-muted p-6"><p className="font-display text-2xl font-semibold text-primary">{t}</p><p className="mt-2 text-sm">{d}</p></div>)}

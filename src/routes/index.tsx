@@ -36,7 +36,7 @@ function Index() {
           </div>
         </div>
         <a href="#plants" aria-label="Explore Golden Pothos and more plants" className="group glass-strong mx-auto block w-full max-w-sm overflow-hidden rounded-2xl">
-          <div className="glass-photo"><img src={pothos} alt="Golden Pothos in a pot" className="aspect-[5/3] w-full object-cover mix-blend-multiply transition-transform duration-500 group-hover:scale-105 sm:aspect-[5/4] lg:aspect-square" /></div>
+          <div className="glass-photo"><img src={pothos} alt="Golden Pothos in a pot" className="plant-cutout aspect-[5/3] w-full object-contain p-4 transition-transform duration-500 group-hover:scale-105 sm:aspect-[5/4] lg:aspect-square" /></div>
           <div className="flex items-center justify-between gap-4 p-5"><span><span className="block text-xs text-muted-foreground">A little favourite</span><span className="mt-1 block font-display text-xl">Golden Pothos</span></span><ArrowRight size={22} /></div>
         </a>
       </section>

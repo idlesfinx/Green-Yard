@@ -31,7 +31,7 @@ function Contact() {
           <p className="flex gap-3"><MapPin className="shrink-0 text-primary" /><span><b className="block">We serve</b><span className="text-muted-foreground">{TOWNS.join(", ")} & nearby</span></span></p>
         </div>
       </div>
-      <img src={pothos} alt="Golden pothos plant" className="aspect-square w-full rounded-3xl bg-card object-cover" />
+      <img src={pothos} alt="Golden pothos plant" className="aspect-square w-full rounded-3xl glass-photo plant-cutout border border-glass-border object-contain p-6" />
     </section>
   );
 }

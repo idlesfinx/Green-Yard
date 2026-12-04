@@ -182,13 +182,20 @@
   box-shadow: inset 0 1px 0 var(--glass-hi);
 }
 
-/* Photo stage: a light frosted tint the plant photo is multiplied onto, so the
-   photo's own white backdrop melts into the glass instead of reading as a
-   white panel. */
+/* Photo stage: frosted glass behind the cut-out plant photos. A soft light pool sits
+   behind the plant and the leafy page backdrop shows through, blurred. */
 @utility glass-photo {
-  background-color: var(--glass-photo);
-  background-image: linear-gradient(oklch(0.92 0.05 118 / 0.55), oklch(0.74 0.075 130 / 0.72));
+  background-color: oklch(0.95 0.02 115 / 7%);
+  background-image:
+    radial-gradient(ellipse 70% 55% at 50% 42%, oklch(0.97 0.03 115 / 22%), transparent 72%),
+    linear-gradient(oklch(0.99 0.01 115 / 10%), oklch(0.2 0.03 135 / 18%));
   backdrop-filter: blur(18px) saturate(150%);
+}
+
+/* Transparent plant cut-outs: never cropped, with a soft shadow so they sit on the glass. */
+@utility plant-cutout {
+  object-fit: contain;
+  filter: drop-shadow(0 14px 18px oklch(0.08 0.02 135 / 45%));
 }
 
 @media (prefers-reduced-motion: reduce) {

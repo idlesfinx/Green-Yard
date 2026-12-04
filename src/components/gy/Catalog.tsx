@@ -14,7 +14,7 @@ function PlantCard({ plant }: { plant: Plant }) {
   return (
     <article className="group glass flex flex-col overflow-hidden rounded-2xl">
       <div className="glass-photo relative aspect-[4/5] overflow-hidden">
-        <img src={plant.image} alt={plant.name} loading="lazy" className="h-full w-full object-cover mix-blend-multiply transition-transform duration-500 group-hover:scale-105" />
+        <img src={plant.image} alt={plant.name} loading="lazy" className="plant-cutout h-full w-full object-contain p-3 transition-transform duration-500 group-hover:scale-105" />
         <span className="absolute left-3 top-3 rounded-full bg-deep/55 px-3 py-1 text-xs font-semibold backdrop-blur-md">{plant.type}</span>
         {plant.petSafe && <span className="absolute right-3 top-3 rounded-full bg-deep/55 px-3 py-1 text-xs font-semibold backdrop-blur-md">Pet safe</span>}
       </div>

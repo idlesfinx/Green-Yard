@@ -77,7 +77,7 @@ export function CartDrawer() {
           ) : (<>
             <ul className="space-y-3">{lines.map(({ plant, qty }) => (
               <li key={plant.id} className="flex gap-3 rounded-2xl border border-border p-3">
-                <img src={plant.image} alt={plant.name} className="h-20 w-20 shrink-0 rounded-xl bg-card object-cover" />
+                <img src={plant.image} alt={plant.name} className="h-20 w-20 shrink-0 rounded-xl bg-card object-contain p-1" />
                 <div className="min-w-0 flex-1">
                   <div className="flex justify-between gap-2"><p className="truncate font-semibold">{plant.name}</p>
                     <button onClick={() => set(plant.id, 0)} aria-label={`Remove ${plant.name}`} className="text-muted-foreground hover:text-destructive"><Trash2 size={16} /></button></div>

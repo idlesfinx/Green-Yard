@@ -26,7 +26,7 @@ function Decorate() {
         <p className={eyebrow}>Decorate My Space</p>
         <h1 className="mt-3 font-display text-4xl font-light leading-tight sm:text-5xl">Tell us your space. <b className="font-semibold">We'll pick.</b></h1>
         <p className="mt-4 text-muted-foreground">Takes a minute. We reply on WhatsApp.</p>
-        <img src={calathea} alt="Calathea plant" className="mt-8 hidden aspect-square w-full rounded-3xl bg-card object-cover lg:block" />
+        <img src={calathea} alt="Calathea plant" className="mt-8 hidden aspect-square w-full rounded-3xl glass-photo plant-cutout border border-glass-border object-contain p-6 lg:block" />
       </div>
       <DecorateForm />
     </section>
